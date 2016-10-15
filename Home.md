@@ -1,7 +1,7 @@
 Welcome to the iReminder wiki!
 
 The feature of iReminder is constructed by the specification of image and phrase. In general, it can be made in two ways, simple and customized: for simple method, raw text is specified; for customized method, each raw text is attached with properties in order to replace default behavior.  
-There is configuration to affect certain general behavior, for example, the slideshow frequency, the font size of phrases, etc.
+There is configuration to affect certain general behavior, for example, the slideshow frequency, the font size of phrases, etc.  
 Several on screen functions are also available, for example, show next/previous image, delete image, etc.
   
 Let's start from the most basic usage.
