@@ -80,6 +80,7 @@ An inspiring way to create ‘sentences’ is to relates with the target image.
     "Inside Out": {}   
   }
  }
+
 // file 'phrase_dynamic.json'
 {
   "dynamic phrases":   
