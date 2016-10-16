@@ -4,6 +4,13 @@ The feature of iReminder is constructed by the specification of image and phrase
 There is configuration to affect certain general behavior, for example, the slideshow frequency, the font size of phrases, etc.  
 Several on screen functions are also available, for example, show next/previous image, delete image, etc.
   
+# Outline
+<a href='https://github.com/r-kan/iReminder/wiki#simple-method'>Simple method</a>  
+<a href='https://github.com/r-kan/iReminder/wiki#customized-method'>Customized method</a>  
+<a href='https://github.com/r-kan/iReminder/wiki#configuration'>Configuration</a>  
+<a href='https://github.com/r-kan/iReminder/wiki#on-screen-functions'>On screen functions</a>  
+<a href='https://github.com/r-kan/iReminder/wiki#faq'>FAQ</a>  
+
 Let's start from the most basic usage.
   
 # Simple method  
