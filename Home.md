@@ -7,17 +7,92 @@ Several on screen functions are also available, for example, show next/previous 
 Let's start from the most basic usage.
   
 * Simple method  
-Raw text can be specified directly by command line, or by a list file (extension name .list) such that raw text is separated by new line.  
-// TODO: usage and example  
+Raw text can be specified by command line, or by list files (extension name .list) such that each raw text is separated by new line:  
+```shell
+iReminder image [image …] [-p phrase]
+```
+For example,  
+```shell
+iReminder cat -p "what kind of cat shall I adopt?"
+```
+, or
+```shell
+iReminder color_of_cats.list -p name_of_cats.list
+
+// file 'cat.list'
+black cats
+brown cats
+
+// file 'cat_names.list'
+name it 'Puppy'?
+name it 'Yummy'?
+```
 
 The simple method adopts an ‘even’ way: each image and phrase is selected in equal chance. On the other hand, the customized method breaks even by specifying weights. It also provides flexibility in searching images and generating sentences.  
 
 * Customized method  
-The customized method takes usage of the .json format file. Full detailed reference, documentation can be found [here(TODO)]. The fastest way to realize how customization can achieve is through examples.  
-// TODO: example 'WEIGHT'  
-// TDDO: example 'PERCENTAGE'  
-// TODO: example 'TARGET'  
-// TODO: example 'relates with image'  
+The customized method takes usage of the json file format. The fastest way to realize how customization can achieve is through examples. Detailed documentation is also available here. // TODO:  
+
+If one pattern is expected to appear two times more than the other, we can have the following:
+```json
+// weight_image.json
+{   
+  "image":   
+  {     
+    "patternA": {"rank": {"kind": "WEIGHT", "value": 1}},     
+    "patternB": {"rank": {"kind": "WEIGHT", "value": 2}}   
+  }
+ } 
+```
+
+Another method is specify the ‘percentage’, which give an absolute appearance ratio among all patterns.  
+
+```json
+// percentage_image.json
+{   
+  "image":   
+  {     
+    "patternC": {"rank": {"kind": "PERCENTAGE", "value": 25}},     
+    "patternD": {"rank": {"kind": "PERCENTAGE", "value": 50}}   
+  }
+ }
+```
+
+If phase is expected only to be attached with certain image, then we can group it and specify the image as the ‘target’ property.  
+```json
+// target.json
+{   
+  "phrase with target":   
+  {     
+    "target": ["patternA", "patternD"],     
+    "sentence": "This sentence applies for patternA and patternD images"    
+  }
+ }
+```
+
+An inspiring way to create ‘sentences’ is to relates with the target image.  
+```json
+// example: animation.json
+{   
+  "image":   
+  {     
+    "Wreck-It Ralph": {"attribute": {"main_actor": ["Ralph", "Vanellope"]}},
+    "Inside Out": {}   
+  }
+ }
+// dynamic_phrase.json
+{
+  "dynamic phrases":   
+  {     
+    "target": "animation",     
+    "sentence":     
+    {       
+      "var(main_actor)：I starred in var(`pattern)!": {"default_value": {"main_actor": "main actor of var(`pattern)"}}     
+    }   
+  }
+}
+```
+Here, the ‘attribute’ property of image, enclosed by the ‘var(‘, ‘)’ pair, is referenced to build a more creative sentence. In addition, var(`pattern) is used to reference the image pattern itself, and ‘default_value’ shall be specified when corresponding attribute does not exist for certain image patterns.  
   
 The most important entry in configuration is the GCS certificate, i.e., cx and api_key. Other entry gives general control to how images and phases are processed.  
 
