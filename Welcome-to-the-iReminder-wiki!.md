@@ -1,1 +1,0 @@
-<a href='https://github.com/r-kan/iReminder/wiki#welcome-to-the-ireminder-wiki'></a>
