@@ -127,15 +127,17 @@ At run time (browsing), several viewing functions are provided. They are enabled
 # On screen functions  
 | key        | function           |
 | ------------- |:-------------:|
+| h \| H | switch on screen help      |
+| i \| I | switch on screen info      |
+| p \| P | pause \| continue      |
+| q \| Q | quit program     |
+| -> (right arrow) | next picture      |
+| <- (left arrow) | previous picture      |
+| + | increase picture rank     |
+| - | decrease picture rank     |
 | esc      | switch fullscreen |
-| backspace (Windows/linux)      | remove picture      |
+| backspace (Windows \| Linux)      | remove picture      |
 | delete (OSX) | remove picture      |
-| h | help      |
-| i | info      |
-| -> | next picture      |
-| <- | previous picture      |
-| p | pause slideshow      |
-| q | quit      |
 
 The following sections cover some technical details. Check it only when you are interested to corresponding topics.  
 
