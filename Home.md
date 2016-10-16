@@ -149,5 +149,7 @@ At run time (browsing), several viewing functions are provided. They are enabled
 The following sections cover some technical details. Check it only when you are interested to corresponding topics.  
 
 # FAQ  
-When and how GCS is issued?  
-// TODO
+* When and how GCS (Google Custom Search) is issued?  
+As GCS is either paid or free in limited search requests, iReminder adopts a conservative way in issuing a search.  
+Conceptually, a search with less new result causes longer time to next search. In some sense it then guarantees little wasted search requests. In practice, one search action in iReminder get 60 image urls by 6 times of GCS request of 10 results. We can modify the value of **Configuration->search->search_latency** to change the search rate, if the default setting does not make use of GCS very well.  
+For example, a typical free account has a limit of 100 requests per day, and thus iReminder can search up to 100 / 6 = 16 image patterns. If somehow there is a lot more patterns than 16, then some patterns may get no chance to have search, due to the limit is too quick to meet. By larger the value of **search_latency**, the overall search rate is lower, and thus the situation can be alleviated.
