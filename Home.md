@@ -1,4 +1,4 @@
-Welcome to the iReminder wiki!
+# Welcome to the iReminder wiki!
 
 The feature of iReminder is constructed by the specification of image and phrase. In general, it can be made in two ways, simple and customized: for simple method, raw text is specified; for customized method, each raw text is attached with properties in order to replace default behavior.  
 There is configuration to affect certain general behavior, for example, the slideshow frequency, the font size of phrases, etc.  
@@ -6,7 +6,7 @@ Several on screen functions are also available, for example, show next/previous 
   
 Let's start from the most basic usage.
   
-* Simple method  
+# Simple method  
 Raw text can be specified by command line, or by list files (extension name .list) such that each raw text is separated by new line:  
 ```shell
 iReminder image [image …] [-p phrase]
@@ -27,10 +27,11 @@ brown cats
 name it 'Puppy'?
 name it 'Yummy'?
 ```
-
+  
+  
 The simple method adopts an ‘even’ way: each image and phrase is selected in equal chance. On the other hand, the customized method breaks even by specifying weights. It also provides flexibility in searching images and generating sentences.  
 
-* Customized method  
+# Customized method  
 The customized method takes usage of the json file format. The fastest way to realize how customization can achieve is through examples. Detailed documentation is also available here. // TODO:  
 
 If one pattern is expected to appear two times more than the other, we can have the following:
@@ -95,19 +96,49 @@ An inspiring way to create ‘sentences’ is to relates with the target image.
 ```
 Here, the ‘attribute’ property of image, enclosed by the ‘var(‘, ‘)’ pair, is referenced to build a more creative sentence. In addition, var(`pattern) is used to reference the image pattern itself, and ‘default_value’ shall be specified when corresponding attribute does not exist for certain image patterns.  
   
+  
 The most important entry in configuration is the GCS certificate, i.e., cx and api_key. Other entry gives general control to how images and phases are processed.  
+  
+# Configuration  
+**[search]**   
+`api_key`=api_key acquired from **GCS**  
+`cx`=cx acquired from **GCS**  
+`search_latency`=n (default: 3)  
+* n: the frequency to have image search, the lower the more frequent doing search  
 
-* Configuration  
-// TODO: search  
-// TODO: image  
-// TODO: phrase  
+**[global]**  
+`data_location`=home  
+* home: the directory pictures and program files (.pickle) reside
+
+**[image]**  
+`slideshow_frequency`=n (default: 10)  
+* n: the frequency in second to have slideshow  
+
+**[phrase]**  
+`ratio`=n (default: 100)  
+* n: a fixed percentage ratio (0-100) to show phrase  
+  
+`font_size`=n (default: 64)  
+* n: phrase font size in pixel  
+  
   
 At run time (browsing), several viewing functions are provided. They are enabled/disabled through specific keyboard buttons.  
 
-* On screen functions  
-// TODO:  
+# On screen functions  
+| key        | function           |
+| ------------- |:-------------:|
+| esc      | switch fullscreen |
+| backspace (Windows/linux)      | remove picture      |
+| delete (OSX) | remove picture      |
+| h | help      |
+| i | info      |
+| -> | next picture      |
+| <- | previous picture      |
+| p | pause slideshow      |
+| q | quit      |
 
 The following sections cover some technical details. Check it only when you are interested to corresponding topics.  
 
-* FAQ  
+# FAQ  
 When and how GCS is issued?  
+// TODO
