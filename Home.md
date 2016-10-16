@@ -39,7 +39,7 @@ name it 'Yummy'?
 The simple method adopts an ‘even’ way: each image and phrase is selected in equal chance. On the other hand, the customized method breaks even by specifying weights. It also provides flexibility in searching images and generating sentences.  
 
 # Customized method  
-The customized method takes usage of the json file format. The fastest way to realize how customization can achieve is through examples. Detailed documentation is also available here. // TODO:  
+The customized method takes usage of the json file format. The fastest way to realize how customization can achieve is through examples. Detailed documentation adopts <a href='http://json-schema.org'>JSON Schema</a> is also available <a href=''>here</a>.  
 
 If one pattern is expected to appear two times more than the other, we can have the following:
 ```json
