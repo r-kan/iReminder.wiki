@@ -35,7 +35,7 @@ The customized method takes usage of the json file format. The fastest way to re
 
 If one pattern is expected to appear two times more than the other, we can have the following:
 ```json
-// image_weight.json
+// file 'image_weight.son'
 {   
   "image":   
   {     
@@ -48,7 +48,7 @@ If one pattern is expected to appear two times more than the other, we can have 
 Another method is specify the ‘percentage’, which give an absolute appearance ratio among all patterns.  
 
 ```json
-// image_percentage.json
+// file 'image_percentage.json'
 {   
   "image":   
   {     
@@ -60,7 +60,7 @@ Another method is specify the ‘percentage’, which give an absolute appearanc
 
 If phase is expected only to be attached with certain image, then we can group it and specify the image as the ‘target’ property.  
 ```json
-// phrase_target.json
+// file 'phrase_target.json'
 {   
   "phrase with target":   
   {     
@@ -72,7 +72,7 @@ If phase is expected only to be attached with certain image, then we can group i
 
 An inspiring way to create ‘sentences’ is to relates with the target image.  
 ```json
-// image_animation.json
+// file 'image_animation.json'
 {   
   "image":   
   {     
@@ -80,7 +80,7 @@ An inspiring way to create ‘sentences’ is to relates with the target image.
     "Inside Out": {}   
   }
  }
-// phrase_dynamic.json
+// file 'phrase_dynamic.json'
 {
   "dynamic phrases":   
   {     
