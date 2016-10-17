@@ -149,7 +149,7 @@ At run time (browsing), several viewing functions are provided. They are enabled
 | backspace (Windows \| Linux)      | remove picture      |
 | delete (OSX) | remove picture      |
 
-The following section covers some technical details. Check it when you are interested to corresponding topics.  
+The following section covers some technical details. Check it if you are interested to corresponding topics.  
 
 # FAQ  
 * When and how Google Custom Search (GCS) is issued?  
