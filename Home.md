@@ -1,8 +1,8 @@
 # Welcome to the iReminder wiki!
 
 The feature of iReminder is constructed by image and phrase specification. In general, it can be made in two ways, simple and customized: for simple method, raw text is specified; for customized method, each raw text is attached with properties to replace default behavior.  
-Certain general behavior is configurable, for example, the slideshow frequency, the font size of phrases, etc.  
-On screen functions are also available, for example, show next/previous image, delete image, etc.
+Certain general behavior is configurable, for example, the slideshow frequency, and the font size of phrases.  
+On screen functions are also available, for example, show next image, and delete image.
   
 # Outline
 <a href='https://github.com/r-kan/iReminder/wiki#simple-method'>Simple method</a>  
