@@ -1,7 +1,7 @@
 # Welcome to the iReminder wiki!
 
 The feature of iReminder is constructed by image and phrase specification. In general, it can be made in two ways, simple and customized: for simple method, raw text is specified; for customized method, each raw text is attached with properties to replace default behavior.  
-Certain general behavior is configurable, for example, the slideshow frequency, and the font size of phrases.  
+Certain general setting is configurable, for example, the slideshow frequency, and the font size of phrases.  
 On screen functions are also available, for example, show next image, and delete image.
   
 # Outline
@@ -22,13 +22,13 @@ For example,
 ```shell
 iReminder cat -p "what kind of cat shall I adopt?"
 ```
-, or
+or
 ```shell
 iReminder color_of_cats.list -p name_of_cats.list
 
 // file 'cat.list'
-black cats
-brown cats
+black cat
+brown cat
 
 // file 'cat_names.list'
 name it 'Puppy'?
@@ -66,7 +66,7 @@ By specifying **PERCENTAGE**, an absolute appearance ratio is given among all pa
  }
 ```
 
-If phase is expected to be attached with certain, not all image, we can group it in **sentence** and also specify the **target** property with the image pattern.  
+If phase is expected to be attached with certain, not all image, we can group it in **sentence** and specify the **target** property with the image pattern.  
 ```json
 // file 'phrase_target.json'
 {   
@@ -104,7 +104,7 @@ An inspiring way is to relate phrases with images.
   }
 }
 ```
-Here, _main_actor_ is the **attribute** property of image. It is enclosed by the `var(`, `)` pair in _phrase_dynamic.json_ to build a more creative sentence. In addition, **var(\`pattern)** resolves to the image pattern itself. **default_value** shall be specified when corresponding attribute does not exist for certain image patterns.  
+Here, _main_actor_ is the **attribute** property of image. It is enclosed by the `var(`, `)` pair in _phrase_dynamic.json_ to build a more creative sentence. In addition, **var(\`pattern)** resolves to the selected image pattern. **default_value** shall be specified when corresponding attribute does not exist for certain target patterns.  
   
   
 The most important entry in configuration is the GCS certificate, i.e., cx and api_key. Other entry gives general control how images and phases are processed.  
@@ -132,7 +132,7 @@ The most important entry in configuration is the GCS certificate, i.e., cx and a
 * n: phrase font size in pixel  
   
   
-At run time (browsing), several viewing functions are provided. They are enabled/disabled through specific keyboard buttons.  
+At run time, several viewing related functions are provided. They are enabled/disabled through specific keyboard buttons.  
 
 # On screen functions  
 | key        | function           |
@@ -149,10 +149,10 @@ At run time (browsing), several viewing functions are provided. They are enabled
 | backspace (Windows \| Linux)      | remove picture      |
 | delete (OSX) | remove picture      |
 
-The following section covers some technical details. Check it if you are interested to corresponding topics.  
+The following section covers some technical details. Check if you are interested to corresponding topics.  
 
 # FAQ  
 * When and how Google Custom Search (GCS) is issued?  
-As GCS is either paid or free in limited search requests, iReminder adopts a conservative way in issuing a search.  
-Conceptually, a search with less new result takes longer time to next search. In some sense it then guarantees little wasted search requests. In practice, one search in iReminder get 60 image urls by 6 GCS requests (each gets 10 results). We can modify the value **Configuration->search->search_latency** to change search rate, if the default setting does not make use of GCS very well.  
-For example, a typical free account has a limit of 100 requests per day, and thus iReminder can search up to 100 / 6 = 16 image patterns. If somehow there is a lot more patterns than 16, then some patterns may have little chance to search, due to the limit can be met so quickly. By making bigger the value **search_latency**, the overall search rate is lower, and thus the situation can be alleviated.
+As GCS is either paid or free in limited requests, iReminder adopts a conservative way in issuing a search.  
+Conceptually, a search with less new result takes longer time till next search. In some sense it then guarantees little wasted requests. In practice, one search in iReminder get 60 image urls by 6 GCS requests (each gets 10 results). Search rate can be changed by modifying **Configuration->search->search_latency**, if the default setting does not make use of GCS very well.  
+For example, a typical free account has a limit of 100 requests per day, and thus iReminder can search up to 100 / 6 = 16 image patterns. If somehow there is a lot more patterns than 16, then some of them may have little chance to search, due to the limit can be so quick to exceed. To alleviate the situation, we can make bigger **search_latency**, and then the overall search rate will be lower.
