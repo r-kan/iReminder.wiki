@@ -154,12 +154,13 @@ The following section covers some technical details. Check if you are interested
 # FAQ  
 * How to apply for a Google Custom Search `api_key` and `cx`?  
     * Sign-up/Sign-in an account for <a href='https://console.developers.google.com/apis'>Google API Console</a>.  
-    * In the **Credential** section, click **Create credentials**.  
-    * Go to the <a href='https://cse.google.com/cse/all'>Custom Search Engine</a> page, create a search engine.  
-    * Edit the engine by  
+    * In the **Credential** page, click **Create credentials** to get `api_key`.  
+    * Go to the <a href='https://cse.google.com/cse/all'>Custom Search Engine</a> homepage, create a search engine.  
+    * In the **Edit search engine** page  
         * In the **Image search** section, switch image search to **ON**.  
-        * Select **Search the entire web but emphasize included sites**.  
-    * Back to the API Console page, **enable Custom Search API** in the **Dashboard** section.  
+        * Select **Search the entire web but emphasize included sites**. 
+        * Get `cx` (the search engine ID).   
+    * Back to the API Console page, **enable Custom Search API** in the **Dashboard** page.  
   
 * When and how Google Custom Search is issued?  
     * As Google Custom Search (GCS) is either paid or free in limited requests, iReminder adopts a conservative way in issuing a search.  
