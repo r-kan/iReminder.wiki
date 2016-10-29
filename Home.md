@@ -152,7 +152,16 @@ At run time, several viewing related functions are provided. They are enabled/di
 The following section covers some technical details. Check if you are interested to corresponding topics.  
 
 # FAQ  
-* When and how Google Custom Search (GCS) is issued?  
-As GCS is either paid or free in limited requests, iReminder adopts a conservative way in issuing a search.  
-Conceptually, a search with less new result takes longer time till next search. In some sense it then guarantees little wasted requests. In practice, one search in iReminder get 60 image urls by 6 GCS requests (each gets 10 results). Search rate can be changed by modifying **Configuration->search->search_latency**, if the default setting does not make use of GCS very well.  
-For example, a typical free account has a limit of 100 requests per day, and thus iReminder can search up to 100 / 6 = 16 image patterns. If somehow there is a lot more patterns than 16, then some of them may have little chance to search, due to the limit can be so quick to be reached. To alleviate the situation, we can make bigger **search_latency**, and then the overall search rate will be lower.
+* How to apply for a Google Custom Search `api_key` and `cx`?  
+    * Sign-up/Sign-in an account for <a href='https://console.developers.google.com/apis'>Google API Console</a>.  
+    * In the **Credential** section, click **Create credentials**.  
+    * Go to the <a href='https://cse.google.com/cse/all'>Custom Search Engine</a> page, create a search engine.  
+    * Edit the engine by  
+        * In the **Image search** section, switch image search to **ON**.  
+        * Select **Search the entire web but emphasize included sites**.  
+    * Back to the API Console page, **enable Custom Search API** in the **Dashboard** section.  
+  
+* When and how Google Custom Search is issued?  
+    * As Google Custom Search (GCS) is either paid or free in limited requests, iReminder adopts a conservative way in issuing a search.  
+    * Conceptually, a search with less new result takes longer time till next search. In some sense it then guarantees little wasted requests. In practice, one search in iReminder get 60 image urls by 6 GCS requests (each gets 10 results). Search rate can be changed by modifying **Configuration->search->search_latency**, if the default setting does not make use of GCS very well.  
+    * For example, a typical free account has a limit of 100 requests per day, and thus iReminder can search up to 100 / 6 = 16 image patterns. If somehow there is a lot more patterns than 16, then some of them may have little chance to search, due to the limit can be so quick to be reached. To alleviate the situation, we can make bigger **search_latency**, and then the overall search rate will be lower.  
