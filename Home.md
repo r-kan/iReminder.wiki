@@ -135,19 +135,19 @@ The most important entry in configuration is the GCS certificate, i.e., cx and a
 At run time, several viewing related functions are provided. They are enabled/disabled through specific keyboard buttons.  
 
 # On screen functions  
-| key        | function           |
+| function | key |
 | ------------- |:-------------:|
-| h \| H | switch on screen help      |
-| i \| I | switch on screen info      |
-| p \| P | pause \| continue      |
-| q \| Q | quit program     |
-| -> (right arrow) | next picture      |
-| <- (left arrow) | previous picture      |
-| + | increase picture rank     |
-| - | decrease picture rank     |
-| esc      | switch fullscreen |
-| backspace (Windows \| Linux)      | remove picture      |
-| delete (OSX) | remove picture      |
+| switch on screen help | h \| H |
+| switch on screen info | i \| I |
+| pause \| continue | p \| P |
+| quit program | q \| Q |
+| next picture | -> (right arrow) |
+| previous picture | <- (left arrow) |
+| increase picture rank | + |
+| decrease picture rank | - |
+| switch fullscreen | esc |
+| remove picture (Windows \| Linux) | backspace |
+| remove picture (OSX) | delete |
 
 The following section covers some technical details. Check if you are interested to corresponding topics.  
 
