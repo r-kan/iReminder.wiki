@@ -113,23 +113,30 @@ The most important entry in configuration is the GCS certificate, i.e., cx and a
 **[search]**   
 `api_key`=api_key acquired from **GCS**  
 `cx`=cx acquired from **GCS**  
-`search_latency`=n (default: 3)  
-* n: the frequency to have image search, the lower the more frequent doing search  
-
+`search_latency`=_n_ (default: 3)  
+* _n_: the frequency to have image search, the lower the more frequent doing search  
+  
+`search_unit_size`=_n_ (default: 10)  
+* _n_: image url count per search (minimal: 10)  
+  
+`search_mg_size`=_img_size_ (default: xlarge)  
+* _img_size_: value(s) from {icon, small, medium, large, xlarge, xxlarge, huge}, separated by '|'  
+* example: large|xlarge   
+  
 **[global]**  
-`data_location`=home  
-* home: the directory pictures and program files (.pickle) reside
+`data_location`=_home_  
+* _home_: the directory pictures and program files (.pickle) reside
 
 **[image]**  
-`slideshow_frequency`=n (default: 10)  
-* n: the frequency in second to have slideshow  
+`slideshow_frequency`=_n_ (default: 10)  
+* _n_: the frequency in second to have slideshow  
 
 **[phrase]**  
-`ratio`=n (default: 100)  
-* n: a fixed percentage ratio (0-100) to show phrase  
+`ratio`=_n_ (default: 100)  
+* _n_: a fixed percentage ratio (0-100) to show phrase  
   
-`font_size`=n (default: 64)  
-* n: phrase font size in pixel  
+`font_size`=_n_ (default: 64)  
+* _n_: phrase font size in pixel  
   
   
 At run time, several viewing related functions are provided. They are enabled/disabled through specific keyboard buttons.  
