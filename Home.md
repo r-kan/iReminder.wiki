@@ -116,8 +116,8 @@ The most important entry in configuration is the GCS certificate, i.e., cx and a
 `search_latency`=_n_ (default: 3)  
 * _n_: the frequency to have image search, the lower the more frequent doing search  
   
-`search_unit_size`=_n_ (default: 10)  
-* _n_: image url count per search (minimal: 10)  
+`search_unit_size`=_n_ (default: 10, minimal: 10)  
+* _n_: image url count per search  
   
 `search_mg_size`=_img_size_ (default: xlarge)  
 * _img_size_: value(s) from {icon, small, medium, large, xlarge, xxlarge, huge}, separated by '|'  
