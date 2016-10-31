@@ -132,7 +132,7 @@ The most important entry in configuration is the GCS certificate, i.e., cx and a
 * _n_: the interval in seconds have slideshow  
 
 **[phrase]**  
-`attach_rate`=_n_ (default: 100, 0 <= n <= 100)  
+`attach_rate`=_n_ (default: 100)  
 * _n_: a fixed percentage (0-100) to attach image with phrase  
   
 `font_size`=_n_ (default: 64)  
