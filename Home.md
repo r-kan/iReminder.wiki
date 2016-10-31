@@ -120,7 +120,7 @@ The most important entry in configuration is the GCS certificate, i.e., cx and a
 * _n_: image url count per search  
   
 `img_size`=_img_size_ (default: xlarge)  
-* _img_size_: value(s) from {**icon**, **small**, **medium**, **large**, **xlarge**, **xxlarge**, **huge**}, separated by '|'  
+* _img_size_: value(s) from **icon**, **small**, **medium**, **large**, **xlarge**, **xxlarge**, **huge**, separated by '|'  
 * example: large|xlarge   
   
 **[global]**  
