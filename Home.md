@@ -113,30 +113,30 @@ The most important entry in configuration is the GCS certificate, i.e., cx and a
 **[search]**   
 `api_key`=api_key acquired from **GCS**  
 `cx`=cx acquired from **GCS**  
-`search_latency`=_n_ (default: 3)  
-* _n_: the frequency to have image search, the lower the more frequent doing search  
+`latency`=_n_ (default: 3)  
+* _n_: the latency to have image search; the lower the more frequent doing search  
   
-`search_unit_size`=_n_ (default: 10, minimal: 10)  
+`search_size`=_n_ (default: 10, minimal: 10)  
 * _n_: image url count per search  
   
-`search_img_size`=_img_size_ (default: xlarge)  
+`img_size`=_img_size_ (default: xlarge)  
 * _img_size_: value(s) from {icon, small, medium, large, xlarge, xxlarge, huge}, separated by '|'  
 * example: large|xlarge   
   
 **[global]**  
 `data_location`=_home_  
-* _home_: the directory pictures and program files (.pickle) reside
+* _home_: the directory retrieved pictures and program files (.pickle) reside
 
 **[image]**  
-`slideshow_frequency`=_n_ (default: 10)  
-* _n_: the frequency in second to have slideshow  
+`slideshow_rate`=_n_ (default: 10)  
+* _n_: the interval in seconds have slideshow  
 
 **[phrase]**  
-`ratio`=_n_ (default: 100)  
-* _n_: a fixed percentage ratio (0-100) to show phrase  
+`attach_rate`=_n_ (default: 100, 0 <= n <= 100)  
+* _n_: a fixed percentage (0-100) to attach image with phrase  
   
 `font_size`=_n_ (default: 64)  
-* _n_: phrase font size in pixel  
+* _n_: font size in pixel  
   
   
 At run time, several viewing related functions are provided. They are enabled/disabled through specific keyboard buttons.  
@@ -171,5 +171,5 @@ The following section covers some technical details. Check if you are interested
   
 * When and how Google Custom Search is issued?  
     * As Google Custom Search (GCS) is either paid or free in limited requests, iReminder adopts a conservative way in issuing a search.  
-    * Conceptually, a search with less new result takes longer time till next search. In some sense it then guarantees little wasted requests. In practice, the number of retrieved image urls per search in iReminder is configurable with a minimum value 10 (each GCS request gets 10 results) by **Configuration->search->search_unit_size**. Also search rate can be changed by **Configuration->search->search_latency**, if the default setting does not make use of GCS very well.  
-    * For example, a typical free account has a limit of 100 requests per day. If we configure iReminder to obtain 60 image urls per search (means there are actual 6 GCS request), we can search up to 100 / 6 = 16 image patterns. Meanwhile, if somehow there is a lot more patterns than 16, then some of them may have little chance to search, due to the limit can be so quick to be reached. To alleviate the situation, we can make bigger **search_latency**, and then the overall search rate will be lower.  
+    * Conceptually, a search with less new result takes longer time till next search. In some sense it then guarantees little wasted requests. In practice, the number of retrieved image urls per search in iReminder is configurable with a minimum value 10 (each GCS request gets 10 results) by **Configuration->search->search_size**. Also search rate can be changed by **Configuration->search->latency**, if the default setting does not make use of GCS very well.  
+    * For example, a typical free account has a limit of 100 requests per day. If we configure iReminder to obtain 60 image urls per search (means there are actual 6 GCS request), we can search up to 100 / 6 = 16 image patterns. Meanwhile, if somehow there is a lot more patterns than 16, then some of them may have little chance to search, due to the limit can be so quick to be reached. To alleviate the situation, we can make **latency** bigger, and then the overall search rate will be lower.  
