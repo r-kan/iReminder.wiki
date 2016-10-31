@@ -135,7 +135,7 @@ The most important entry in configuration is the GCS certificate, i.e., cx and a
 `attach_rate`=_n_ (default: 100)  
 * _n_: a fixed percentage (0-100) to attach image with phrase  
   
-`font_size`=_n_ (default: 64)  
+`font_size`=_n_ (default: 32)  
 * _n_: font size in pixel  
   
   
