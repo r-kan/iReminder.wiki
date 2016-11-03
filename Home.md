@@ -10,7 +10,7 @@ In Unix-like system, the following does the installation.
 `apt-get install python-tk`  
 `apt-get install python-imaging-tk`  
   
-Except Tcl/Tk, some third party modules are required. They can be installed via **pip** by the following.  
+Some assistant modules are required. They can be installed via **pip** as follows:  
 `python setup.py install`    
 
 # Outline
