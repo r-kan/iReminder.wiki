@@ -25,7 +25,7 @@ Let's start from the basic usage.
 # Simple method  
 Raw text can be specified by command line, or by list files (.list) such that each raw text is separated by new line:  
 ```shell
-iReminder image [image …] [-p phrase]
+iReminder image [image] [-p phrase]
 ```
 For example,  
 ```shell
@@ -48,7 +48,11 @@ name it 'Yummy'?
 The simple method adopts an ‘even’ way: each image and phrase is selected in equal chance. On the other hand, the customized method breaks even by specifying weights. It also provides flexibility in searching images and generating sentences.  
 
 # Customized method  
-The customized method utilizes the json file format. Detailed documentation in terms of <a href='http://json-schema.org'>JSON Schema</a> is available <a href='https://r-kan.github.io/iReminder-json-doc/index.html'>here</a>. In the following, we will go through the major feature through examples.  
+The customized method utilizes the json file format by  
+```shell
+iReminder image.json [image.json] [-p phrase.json]
+```
+Detailed documentation in terms of <a href='http://json-schema.org'>JSON Schema</a> is available <a href='https://r-kan.github.io/iReminder-json-doc/index.html'>here</a>. In the following, we will go through the major feature through examples.  
 
 If one pattern is expected to appear two times more than the other, for example, we can have the following:
 ```json
