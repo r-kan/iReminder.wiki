@@ -4,6 +4,15 @@ The feature of iReminder is constructed by image and phrase specification. In ge
 Certain general setting is configurable, for example, the slideshow frequency, and the font size of phrases.  
 On screen functions are also available, for example, show next image, and delete image.
   
+# System requirement and Installation
+You need have **python2.7** with **Tcl/Tk** installed to run iReminder.  
+In Unix-like system, the following does the installation.  
+`apt-get install python-tk`  
+`apt-get install python-imaging-tk`  
+  
+Except Tcl/Tk, some third party modules are required. They can be installed via **pip** by the following.  
+`python setup.py install`    
+
 # Outline
 <a href='https://github.com/r-kan/iReminder/wiki#simple-method'>Simple method</a>  
 <a href='https://github.com/r-kan/iReminder/wiki#customized-method'>Customized method</a>  
