@@ -5,7 +5,7 @@ Certain general setting is configurable, for example, the slideshow frequency, a
 On screen functions are also available, for example, show next image, and delete image.
   
 # System requirement and Installation
-You need have **python2.7** with **Tcl/Tk** installed to run iReminder.  
+You need **python2.7** with **Tcl/Tk** installed to run iReminder.  
 In Unix-like system, the following does the installation.  
 `apt-get install python-tk`  
 `apt-get install python-imaging-tk`  
