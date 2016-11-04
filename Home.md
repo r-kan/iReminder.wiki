@@ -79,7 +79,7 @@ By specifying **PERCENTAGE**, an absolute appearance ratio is given among all pa
  }
 ```
 
-Download files: <a href='https://github.com/r-kan/iReminder/blob/master/example/wiki_file/image_weight.json'>image_weight.json</a>, <a href='https://github.com/r-kan/iReminder/blob/master/example/wiki_file/image_percentage.json'>image_percentage.json</a>
+Download files: <a href='https://raw.githubusercontent.com/r-kan/iReminder/master/example/wiki_file/image_animation.json'>image_weight.json</a>, <a href='https://raw.githubusercontent.com/r-kan/iReminder/master/example/wiki_file/image_percentage.json'>image_percentage.json</a>
 
 If phase is expected to be attached with certain, not all image, we can group it in **sentence** and specify the **target** property with the image pattern.  
 ```json
