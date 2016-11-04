@@ -121,6 +121,7 @@ An inspiring way is to relate phrases with images.
 ```
 Here, _main_actor_ is the **attribute** property of image. It is enclosed by the `var(`, `)` pair in _phrase_dynamic.json_ to build a more creative sentence. In addition, **var(\`pattern)** resolves to the selected image pattern. **default_value** shall be specified when corresponding attribute does not exist for certain target patterns.  
   
+Download files: <a href='https://raw.githubusercontent.com/r-kan/iReminder/master/example/wiki_file/phrase_target.json'>phrase_target.json</a>, <a href='https://raw.githubusercontent.com/r-kan/iReminder/master/example/wiki_file/image_animation.json'>image_animation.json</a>, <a href='https://raw.githubusercontent.com/r-kan/iReminder/master/example/wiki_file/phrase_dynamic.json'>phrase_dynamic.json</a>
   
 The most important entry in configuration is the GCS certificate, i.e., cx and api_key. Other entry gives general control how images and phases are processed.  
   
