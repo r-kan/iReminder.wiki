@@ -57,24 +57,24 @@ Detailed documentation in terms of <a href='http://json-schema.org'>JSON Schema<
 If one pattern is expected to appear two times more than the other, for example, we can have the following:
 ```json
 // file 'image_weight.json'
-{   
-  "image":   
-  {     
-    "patternA": {"rank": {"kind": "WEIGHT", "value": 1}},     
-    "patternB": {"rank": {"kind": "WEIGHT", "value": 2}}   
+{ 
+  "image": 
+  { 
+    "patternA": {"rank": {"kind": "WEIGHT", "value": 1}}, 
+    "patternB": {"rank": {"kind": "WEIGHT", "value": 2}} 
   }
- } 
+ }
 ```
 
 By specifying **PERCENTAGE**, an absolute appearance ratio is given among all patterns.  
 
 ```json
 // file 'image_percentage.json'
-{   
-  "image":   
-  {     
-    "patternC": {"rank": {"kind": "PERCENTAGE", "value": 25}},     
-    "patternD": {"rank": {"kind": "PERCENTAGE", "value": 50}}   
+{ 
+  "image": 
+  { 
+    "patternC": {"rank": {"kind": "PERCENTAGE", "value": 25}}, 
+    "patternD": {"rank": {"kind": "PERCENTAGE", "value": 50}} 
   }
  }
 ```
@@ -82,11 +82,11 @@ By specifying **PERCENTAGE**, an absolute appearance ratio is given among all pa
 If phase is expected to be attached with certain, not all image, we can group it in **sentence** and specify the **target** property with the image pattern.  
 ```json
 // file 'phrase_target.json'
-{   
-  "phrase with target":   
-  {     
-    "target": ["patternA", "patternD"],     
-    "sentence": "This sentence applies for patternA and patternD images"    
+{ 
+  "phrase with target": 
+  { 
+    "target": ["patternA", "patternD"], 
+    "sentence": "This sentence applies for patternA and patternD images"
   }
  }
 ```
@@ -94,26 +94,26 @@ If phase is expected to be attached with certain, not all image, we can group it
 An inspiring way is to relate phrases with images.  
 ```json
 // file 'image_animation.json'
-{   
-  "image":   
-  {     
+{ 
+  "image": 
+  { 
     "Wreck-It Ralph": {"attribute": {"main_actor": ["Ralph", "Vanellope"]}},
-    "Inside Out": {}   
+    "Inside Out": {} 
   }
  }
 
 // file 'phrase_dynamic.json'
 {
-  "dynamic phrases":   
-  {     
-    "target": "image_animation",     
-    "sentence":     
-    {       
-      "var(main_actor)：I starred in var(`pattern)!": 
+  "dynamic phrases": 
+  { 
+    "target": "image_animation", 
+    "sentence": 
+    { 
+      "var(main_actor)：I starred in var(`pattern)!":
       {
         "default_value": {"main_actor": "main actor of var(`pattern)"}
-      }     
-    }   
+      } 
+    } 
   }
 }
 ```
