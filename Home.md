@@ -141,7 +141,7 @@ The most important entry in configuration is the GCS certificate, i.e., cx and a
   
 **[global]**  
 `data_location`=_home_  
-* _home_: the directory retrieved pictures and program files (.pickle) reside
+* _home_: the directory retrieved pictures and program files (.pickle) reside in  
 
 **[image]**  
 `slideshow_rate`=_n_ (default: 10)  
@@ -160,17 +160,17 @@ At run time, several viewing related functions are provided. They are enabled/di
 # On screen functions  
 | function | key |
 | ------------- |:-------------:|
-| switch on screen help | h \| H |
-| switch on screen info | i \| I |
 | pause \| continue | p \| P |
-| quit program | q \| Q |
 | next picture | -> (right arrow) |
 | previous picture | <- (left arrow) |
 | increase picture rank | + |
 | decrease picture rank | - |
-| switch fullscreen | esc |
 | remove picture (Windows \| Linux) | backspace |
 | remove picture (OSX) | delete |
+| switch fullscreen | esc |
+| switch on screen help | h \| H |
+| switch on screen info | i \| I |
+| quit program | q \| Q |
 
 The following section covers some technical details. Check if you are interested to corresponding topics.  
 
