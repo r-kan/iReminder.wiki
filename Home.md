@@ -16,7 +16,7 @@ Some assistant modules are required. They can be installed via **pip** as follow
 # Outline
 <a href='https://github.com/r-kan/iReminder/wiki#simple-method'>Simple method</a>  
 <a href='https://github.com/r-kan/iReminder/wiki#customized-method'>Customized method</a>  
-<a href='https://github.com/r-kan/iReminder/wiki#Settings'>Settings</a>  
+<a href='https://github.com/r-kan/iReminder/wiki#settings'>Settings</a>  
 <a href='https://github.com/r-kan/iReminder/wiki#on-screen-functions'>On screen functions</a>  
 <a href='https://github.com/r-kan/iReminder/wiki#faq'>FAQ</a>  
 
