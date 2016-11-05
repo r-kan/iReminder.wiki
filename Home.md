@@ -16,7 +16,7 @@ Some assistant modules are required. They can be installed via **pip** as follow
 # Outline
 <a href='https://github.com/r-kan/iReminder/wiki#simple-method'>Simple method</a>  
 <a href='https://github.com/r-kan/iReminder/wiki#customized-method'>Customized method</a>  
-<a href='https://github.com/r-kan/iReminder/wiki#configuration'>Configuration</a>  
+<a href='https://github.com/r-kan/iReminder/wiki#Settings'>Settings</a>  
 <a href='https://github.com/r-kan/iReminder/wiki#on-screen-functions'>On screen functions</a>  
 <a href='https://github.com/r-kan/iReminder/wiki#faq'>FAQ</a>  
 
@@ -123,9 +123,9 @@ Here, _main_actor_ is the **attribute** property of image. It is enclosed by the
   
 Download files: <a href='https://raw.githubusercontent.com/r-kan/iReminder/master/example/wiki_file/phrase_target.json'>phrase_target.json</a>, <a href='https://raw.githubusercontent.com/r-kan/iReminder/master/example/wiki_file/image_animation.json'>image_animation.json</a>, <a href='https://raw.githubusercontent.com/r-kan/iReminder/master/example/wiki_file/phrase_dynamic.json'>phrase_dynamic.json</a>
   
-The most important entry in configuration is the GCS certificate, i.e., cx and api_key. Other entry gives general control how images and phases are processed.  
+The most important entry in program setting is the GCS certificate, i.e., cx and api_key. Other entry gives general control how images and phases are processed.  
   
-# Configuration  
+# Settings  
 **[search]**   
 `api_key`=api_key acquired from **GCS**  
 `cx`=cx acquired from **GCS**  
@@ -187,5 +187,5 @@ The following section covers some technical details. Check if you are interested
   
 * When and how Google Custom Search is issued?  
     * As Google Custom Search (GCS) is either paid or free in limited requests, iReminder adopts a conservative way in issuing a search.  
-    * Conceptually, a search with less new result takes longer time till next search. In some sense it then guarantees little wasted requests. In practice, the number of retrieved image urls per search in iReminder is configurable with a minimum value 10 (each GCS request gets 10 results) by **Configuration->search->search_size**. Also search rate can be changed by **Configuration->search->latency**, if the default setting does not make use of GCS very well.  
+    * Conceptually, a search with less new result takes longer time till next search. In some sense it then guarantees little wasted requests. In practice, the number of retrieved image urls per search in iReminder is configurable with a minimum value 10 (each GCS request gets 10 results) by **Setting->search->search_size**. Also search rate can be changed by **Setting->search->latency**, if the default setting does not make use of GCS very well.  
     * For example, a typical free account has a limit of 100 requests per day. If we configure iReminder to obtain 60 image urls per search (means there are actual 6 GCS request), we can search up to 100 / 6 = 16 image patterns. Meanwhile, if somehow there is a lot more patterns than 16, then some of them may have little chance to search, due to the limit can be so quick to be reached. To alleviate the situation, we can make **latency** bigger, and then the overall search rate will be lower.  
